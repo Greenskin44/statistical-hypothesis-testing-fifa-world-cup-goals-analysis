@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 Greenskin44 (Krumpin’ Coda)
+Copyright (c) 2025 Statistical Hypothesis Testing Project
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,25 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+EDUCATIONAL PURPOSE DISCLAIMER
+
+This project is created solely for educational purposes to demonstrate 
+statistical hypothesis testing methodologies. The analysis and conclusions 
+are intended for learning and should not be used for commercial purposes 
+or as the basis for professional sports analytics decisions.
+
+DATA USAGE DISCLAIMER
+
+The datasets used in this project contain publicly available historical 
+FIFA match results and are utilized solely for educational demonstration 
+of statistical concepts. This project does not claim ownership of the 
+underlying sports data.
+
+INSPIRATION ACKNOWLEDGMENT
+
+This project was inspired by DataCamp's educational content on statistical 
+hypothesis testing and serves as a practical application of statistical 
+concepts in sports analytics.
